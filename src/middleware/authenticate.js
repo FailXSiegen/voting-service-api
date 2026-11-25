@@ -10,6 +10,7 @@ const PUBLIC_QUERY_FIELDS = [
   'staticContentsByPage',
   'staticContentBySection',
   'staticContentByPageSlug',
+  'staticContents',
   'pageSlugs',
   'pageSlugByPageKey',
   'pageSlugBySlug',

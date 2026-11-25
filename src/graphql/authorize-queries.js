@@ -50,7 +50,7 @@ const RULES = {
   translations: PUBLIC,
   translationsByLocale: PUBLIC,
   // CMS: Resolver prüfen canEditContent selbst bzw. filtern auf Veröffentlichtes.
-  staticContents: LOGGED_IN,
+  staticContents: PUBLIC, // Resolver liefert Anonymen nur veröffentlichte Inhalte (DB-Footer-Navigation auf der Login-Seite)
   staticContent: LOGGED_IN,
   staticContentVersions: LOGGED_IN,
   mediaItems: LOGGED_IN,
