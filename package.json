@@ -72,7 +72,8 @@
   "overrides": {
     "cross-undici-fetch": "0.4.8",
     "qs": "^6.16.0",
-    "minimatch@>=7.0.0 <11.0.1": "^11.0.1"
+    "minimatch@>=7.0.0 <11.0.1": "^11.0.1",
+    "cross-spawn": "^7.1.0"
   },
   "engines": {
     "npm": ">=9.0.0",
